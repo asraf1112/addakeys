@@ -1,12 +1,10 @@
 {
-    "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.0.5/AddaKeys-1.0.5.apk",
+    "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.0.6/AddaKeys-1.0.6.apk",
     "changelog": [
-        "Voice quota sesh hole ekhn friendly msg dekhabe + fallback voice e auto switch hbe, app atkabe na",
-        "Listen fix: speaker tap korle ekhn thikmoto voice play hbe",
-        "Mic auto-stop: kotha bola sesh hole mic nijei bondho hoye jbe",
-        "Chat style mood emoji: kothar mood bujhe seshe ....😊 type natural emoji add hbe",
-        "Shortcut fix: bsto shoho shortcut word gula ekhn aro thikmoto convert hbe",
-        "Clipboard privacy: clipboard item delete kora jbe, private/password field er lekha save hbe na"
+        "Let's Connect: About ar Update screen e premium contact section add hoise",
+        "Facebook @mrasraf111 — Visit Profile tap kore direct profile e jao",
+        "Telegram @expert_404_dev — Message on Telegram",
+        "WhatsApp 01977703086 — Chat on WhatsApp tap kore direct chat"
     ],
     "configUrl": "",
     "configVersion": 0,
@@ -14,8 +12,8 @@
     "dictionaryVersion": 0,
     "forceUpdate": false,
     "minSupportedVersionCode": 1,
-    "sha256": "29ab64f7058bf066ca774edb2aa5c7d18fdae546dbb81d8e7b2f385633d303e0",
+    "sha256": "8b61715de69c9ec3d517e45158a71ae0940b0c4cfe142d363eff76e068a12dd0",
     "sizeBytes": 287994,
-    "versionCode": 13,
-    "versionName": "1.0.5"
+    "versionCode": 14,
+    "versionName": "1.0.6"
 }
