@@ -1,0 +1,18 @@
+{
+    "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.0.1/AddaKeys-1.0.1.apk",
+    "changelog": [
+        "Online update live: GitHub theke auto update",
+        "OTA installer fix (FileProvider)",
+        "Complete 1.0 features: fast mic, AI voice, premium UI, 3,359 words"
+    ],
+    "configUrl": "",
+    "configVersion": 0,
+    "dictionaryUrl": "",
+    "dictionaryVersion": 0,
+    "forceUpdate": false,
+    "minSupportedVersionCode": 1,
+    "sha256": "5143080c2ba3530543b0fcf4c5d80ba472a1191d7ef0add31edb5231b9063eb9",
+    "sizeBytes": 230650,
+    "versionCode": 9,
+    "versionName": "1.0.1"
+}
