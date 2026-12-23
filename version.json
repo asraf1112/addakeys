@@ -1,14 +1,13 @@
 {
-  "versionCode": 20,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.0/AddaKeys-1.2.0.apk",
-  "sha256": "90614264b74e9957eda0b84feb254aa8ed8deca520fa388589a6b2f2db23e2f7",
+  "versionCode": 21,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.1/AddaKeys-1.2.1.apk",
+  "sha256": "47001b7a12149d5a8e951e5e598f78661f6cb3790edafb110115a6673973b568",
   "sizeBytes": 963834,
   "changelog": [
-    "Dictionary mega update: 9,108 theke 20,316 entries — daily chat, verb forms, places, slang shoho onek notun word",
-    "Phrase super shortcut: কেমন আছো -> kmn aso, পরে কথা হবে -> pore ktha hbe, এখন ব্যস্ত -> akhn bsto (800 daily phrase)",
-    "English mix aro boro: honestly, favourite, subscription shoho 630 English word full English thakbe",
-    "Suggestion cache/index optimize — boro dictionary-teo lag hobe na"
+    "Keyboard lag fix: Bangla box-e tap korlei keyboard instant ashbe",
+    "Dictionary background-e load hobe, keyboard atke thakbe na",
+    "Suggestion ektu pore auto fill hobe, typing smooth"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
