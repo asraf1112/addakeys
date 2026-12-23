@@ -1,10 +1,11 @@
 {
-    "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.0.6/AddaKeys-1.0.6.apk",
+    "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.0.7/AddaKeys-1.0.7.apk",
     "changelog": [
-        "Let's Connect: About ar Update screen e premium contact section add hoise",
-        "Facebook @mrasraf111 — Visit Profile tap kore direct profile e jao",
-        "Telegram @expert_404_dev — Message on Telegram",
-        "WhatsApp 01977703086 — Chat on WhatsApp tap kore direct chat"
+        "Dictionary boro hoise: 9,108 entries (age 3,691) — notun word, phrase ar Feni/Noakhali word shoho",
+        "Feni / Noakhali mode (opt-in): app-e toggle, keyboard style chip long-press, translator-e Feni pill — AI voice anner elakar tone-e porbe (ai, anne, hani, killai)",
+        "Translator notun simple design: upore Bangla ⇄ Banglish/Feni pill, boro input card, boro mic, niche output card — extra sob menu-te",
+        "Standard style fix: korchi (age korechi ashto), korechi shudhu korechi-r jonno",
+        "Google voice fallback hole ekhon clear note dekhabe, Feni voice AI-tei hoy"
     ],
     "configUrl": "",
     "configVersion": 0,
@@ -12,8 +13,8 @@
     "dictionaryVersion": 0,
     "forceUpdate": false,
     "minSupportedVersionCode": 1,
-    "sha256": "8b61715de69c9ec3d517e45158a71ae0940b0c4cfe142d363eff76e068a12dd0",
-    "sizeBytes": 287994,
-    "versionCode": 14,
-    "versionName": "1.0.6"
+    "sha256": "71eefcd0403e3d811b37c71629af141be390f36723412a022e674020639b8ae4",
+    "sizeBytes": 500986,
+    "versionCode": 15,
+    "versionName": "1.0.7"
 }
