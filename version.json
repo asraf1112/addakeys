@@ -1,13 +1,13 @@
 {
-  "versionCode": 33,
-  "versionName": "1.3.3",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.3/AddaKeys-1.3.3.apk",
-  "sha256": "98d35117e7776ce92f0f8ed9d12c1e8d8814b9e739e87a2cd6d924f24fb54633",
+  "versionCode": 34,
+  "versionName": "1.3.4",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.4/AddaKeys-1.3.4.apk",
+  "sha256": "9fff423a5a5e55e43a739db743431608015e5b7428e8cde2cff408b05b9d75d2",
   "sizeBytes": 903236,
   "changelog": [
-    "Multi-key count fix: AQ. notun format key shoho shob key count hobe",
-    "Ekshathe paste korle newline thakbe, key alada line-e bosbe",
-    "Age ekshathe lege jawa key-o auto alada kore nibe"
+    "AI voice playback fix: Gemini audio ekhn WAV MediaPlayer-e bajbe, silent stall hobe na",
+    "Voice test cache bypass kore saved key gula sotti test korbe, proti key-r HTTP status log-e dekhabe",
+    "Ekta key fail hole porer key auto try, partial audio-teo rotation cholbe"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
