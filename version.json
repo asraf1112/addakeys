@@ -1,18 +1,18 @@
 {
-    "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.0.8/AddaKeys-1.0.8.apk",
-    "changelog": [
-        "Options ekhon slide panel-e: niche choto handle, slide/tap up korle Chat style, Feni mode shoho sob option ashbe, slide down korle lukiye jabe — full space translator-er jonno",
-        "Panel khola/bondho mone thakbe, default bondho — simple clean design",
-        "Dictionary 9,108 entries, Banglish Feni mode, simple Google Translate design ager motoi"
-    ],
-    "configUrl": "",
-    "configVersion": 0,
-    "dictionaryUrl": "",
-    "dictionaryVersion": 0,
-    "forceUpdate": false,
-    "minSupportedVersionCode": 1,
-    "sha256": "c624629f4304d3d5e8dae58c178715f8c35ef1247ed4829407d602c3b7e50b0e",
-    "sizeBytes": 500986,
-    "versionCode": 16,
-    "versionName": "1.0.8"
+  "versionCode": 17,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.0.9/AddaKeys-1.0.9.apk",
+  "sha256": "573c5ecf3a7d2a58cecf11bc36ba3828c15fbb41c471a7b33c4f59ef8707ec7e",
+  "sizeBytes": 517370,
+  "changelog": [
+    "Feni mode ekhon sotti kaj kore: ai, anne, hete, kiya, killai, konai, hani, hon, jaiyyum, khaiyyum, beggun — translator, keyboard typing, suggestion, voice dictation sob jaygay",
+    "Short style-eo Feni transform hobe (tmi->tui, kmn->kenne, jbo->jaiyyum), question-e ni particle (anne khaichen ni?), verb person onujayi jaiba/jaibo/jaiben",
+    "Feni on thakle Listen Feni kothai porbe, online correction Feni ultaite parbe na, toggle sync hobe restart charai"
+  ],
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "dictionaryUrl": "",
+  "dictionaryVersion": 0,
+  "configUrl": "",
+  "configVersion": 0
 }
