@@ -1,15 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.1.1/AddaKeys-1.1.1.apk",
-  "sha256": "948754d3e9c3994f1742c7392bb3240959758e3fe2e11912b68c073ee11fd663",
-  "sizeBytes": 517370,
+  "versionCode": 20,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.0/AddaKeys-1.2.0.apk",
+  "sha256": "90614264b74e9957eda0b84feb254aa8ed8deca520fa388589a6b2f2db23e2f7",
+  "sizeBytes": 963834,
   "changelog": [
-    "App smooth: translator lag fix — blur/gradient mesh remove, typing render fast, suggestion cache",
-    "Keyboard fix: key preview popup ekhon key-r upore ashbe, niche/back-e na",
-    "?123 symbol layout switch-e row overlap/glitch fix",
-    "Suggestion strip flicker fix: placeholder stable, word-er majhe jhapsha hobe na",
-    "Unknown word/name (hi, asraf) suggestion-e typed word-tai ashbe"
+    "Dictionary mega update: 9,108 theke 20,316 entries — daily chat, verb forms, places, slang shoho onek notun word",
+    "Phrase super shortcut: কেমন আছো -> kmn aso, পরে কথা হবে -> pore ktha hbe, এখন ব্যস্ত -> akhn bsto (800 daily phrase)",
+    "English mix aro boro: honestly, favourite, subscription shoho 630 English word full English thakbe",
+    "Suggestion cache/index optimize — boro dictionary-teo lag hobe na"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
