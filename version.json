@@ -1,14 +1,13 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.3",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.3/AddaKeys-1.2.3.apk",
-  "sha256": "ba6a12ba68f13032acbae094c7bad2b612af5bf41e66c337bee8801cbd535cfb",
+  "versionCode": 24,
+  "versionName": "1.2.4",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.4/AddaKeys-1.2.4.apk",
+  "sha256": "8a7b128f9fedc396c7865266534ef38f22a9dfef77e79744345848ed9e319585",
   "sizeBytes": 812282,
   "changelog": [
-    "Mic fix: app translator mic abar kaj korbe, text na ashle clear Banglish error + retry",
-    "Fallback bn-BD -> bn -> Google/default -> voice screen, stuck Shunchi ar na",
-    "Notun dictation ager lekha replace, pause-e same session-e jog, cancel safe, auto-stop",
-    "Keyboard typing/mic sanity fix: composing fail hole direct commit, stale voice callback block"
+    "Mic fix: Shunchi sathe sathe chole jabe na, kotha bolar somoy pabe",
+    "Voice service instant error dile bn/Google/Google voice screen fallback",
+    "Keyboard mic-o same fix"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
