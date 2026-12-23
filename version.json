@@ -1,13 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "1.2.9",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.9/AddaKeys-1.2.9.apk",
-  "sha256": "f45f28a96e0c1c47362577a7fda8032187ec29aa1bfb04f52f7f4e904e5d1fff",
+  "versionCode": 30,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.0/AddaKeys-1.3.0.apk",
+  "sha256": "8058d7e75d700014ead2175fcd2aa4cae136026074072dd24b46a14cf8727fca",
   "sizeBytes": 899140,
   "changelog": [
-    "Voice shona na gele auto Edge/Google fallback — silent audio success hobe na",
-    "Shob voice media volume-e, volume 0 thakle barano hobe",
-    "Corrupt/silent cache delete, ultra fast retry"
+    "AI voice real bug fix: audio focus playback bondho korbe na",
+    "Stuck quota cooldown reset, Voice check-e Voice test button + exact stage",
+    "Volume kom thakle barano, prottek voice tier-e audible check"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
