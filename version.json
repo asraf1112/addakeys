@@ -1,13 +1,13 @@
 {
-  "versionCode": 30,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.0/AddaKeys-1.3.0.apk",
-  "sha256": "8058d7e75d700014ead2175fcd2aa4cae136026074072dd24b46a14cf8727fca",
-  "sizeBytes": 899140,
+  "versionCode": 31,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.1/AddaKeys-1.3.1.apk",
+  "sha256": "908bc1adb6216e2803d3605339b19b434023c438c89a30bbca52418ec7561117",
+  "sizeBytes": 903236,
   "changelog": [
-    "AI voice real bug fix: audio focus playback bondho korbe na",
-    "Stuck quota cooldown reset, Voice check-e Voice test button + exact stage",
-    "Volume kom thakle barano, prottek voice tier-e audible check"
+    "Edge voice notun Microsoft endpoint, exact error stage log",
+    "AI voice cache playback fix, fallback ultra fast",
+    "Edge fail hole circuit breaker, Google druto bajbe"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
