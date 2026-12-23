@@ -1,12 +1,15 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.1.0/AddaKeys-1.1.0.apk",
-  "sha256": "37cb55879446e8207f2a8e3d83b16a55f3f8ee655257c80a810237c634e8e153",
+  "versionCode": 19,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.1.1/AddaKeys-1.1.1.apk",
+  "sha256": "948754d3e9c3994f1742c7392bb3240959758e3fe2e11912b68c073ee11fd663",
   "sizeBytes": 517370,
   "changelog": [
-    "Duplicate header remove: ekhon shudhu ekta AddaKeys header, translator-e extra logo/title nai — beshi space, aro simple clean design",
-    "Bangla/Banglish/Feni pill ekhon aro upore, input-output card beshi jayga pabe"
+    "App smooth: translator lag fix — blur/gradient mesh remove, typing render fast, suggestion cache",
+    "Keyboard fix: key preview popup ekhon key-r upore ashbe, niche/back-e na",
+    "?123 symbol layout switch-e row overlap/glitch fix",
+    "Suggestion strip flicker fix: placeholder stable, word-er majhe jhapsha hobe na",
+    "Unknown word/name (hi, asraf) suggestion-e typed word-tai ashbe"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
