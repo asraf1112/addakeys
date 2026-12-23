@@ -1,13 +1,13 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.4",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.4/AddaKeys-1.2.4.apk",
-  "sha256": "8a7b128f9fedc396c7865266534ef38f22a9dfef77e79744345848ed9e319585",
-  "sizeBytes": 812282,
+  "versionCode": 25,
+  "versionName": "1.2.5",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.5/AddaKeys-1.2.5.apk",
+  "sha256": "9721f4a7de2fb0b2a934ded462a241e76884f02ca3ef841ce280327b2665a562",
+  "sizeBytes": 816378,
   "changelog": [
-    "Mic fix: Shunchi sathe sathe chole jabe na, kotha bolar somoy pabe",
-    "Voice service instant error dile bn/Google/Google voice screen fallback",
-    "Keyboard mic-o same fix"
+    "AI voice quota smart: flash-lite rotation, cache, kom call-e beshi voice",
+    "Quota time thik dekhabe, Google fallback",
+    "krteso kothay readability fix"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
