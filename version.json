@@ -1,13 +1,14 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.1/AddaKeys-1.2.1.apk",
-  "sha256": "47001b7a12149d5a8e951e5e598f78661f6cb3790edafb110115a6673973b568",
-  "sizeBytes": 963834,
+  "versionCode": 22,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.2/AddaKeys-1.2.2.apk",
+  "sha256": "c7b3532cfa736c6c7a8cb13b0772cef2d5866b00ade1ae057a16b69c45acde72",
+  "sizeBytes": 808186,
   "changelog": [
-    "Keyboard lag fix: Bangla box-e tap korlei keyboard instant ashbe",
-    "Dictionary background-e load hobe, keyboard atke thakbe na",
-    "Suggestion ektu pore auto fill hobe, typing smooth"
+    "Smooth + stable: app fast open, crash fix, keyboard instant",
+    "Notun mic dictation ager lekha replace korbe, append hobe na",
+    "Dictionary 20316, suggestion/glide fast, voice/listen fix",
+    "Crash log About-e copy/share (personal lekha thake na)"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
