@@ -1,13 +1,13 @@
 {
-  "versionCode": 25,
-  "versionName": "1.2.5",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.5/AddaKeys-1.2.5.apk",
-  "sha256": "9721f4a7de2fb0b2a934ded462a241e76884f02ca3ef841ce280327b2665a562",
-  "sizeBytes": 816378,
+  "versionCode": 26,
+  "versionName": "1.2.6",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.6/AddaKeys-1.2.6.apk",
+  "sha256": "061abb4f66924989e302a34913e6ecc146283a982b6e03199287e9ec90d0d802",
+  "sizeBytes": 828666,
   "changelog": [
-    "AI voice quota smart: flash-lite rotation, cache, kom call-e beshi voice",
-    "Quota time thik dekhabe, Google fallback",
-    "krteso kothay readability fix"
+    "Edge voice fallback: AI quota sesh hole Microsoft Bangla voice (Nabanita) porbe, tarpor Google",
+    "Voice style-e Edge voice toggle (default on, unofficial)",
+    "Edge voice cache: ekbar shunle pore offline-o cholbe"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
