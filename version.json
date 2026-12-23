@@ -1,13 +1,14 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.6",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.6/AddaKeys-1.2.6.apk",
-  "sha256": "061abb4f66924989e302a34913e6ecc146283a982b6e03199287e9ec90d0d802",
-  "sizeBytes": 828666,
+  "versionCode": 27,
+  "versionName": "1.2.7",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.7/AddaKeys-1.2.7.apk",
+  "sha256": "782334302f96f7a97bb1d220de83162f318a69fa164ca4a5733ce38bd4fbb52a",
+  "sizeBytes": 832762,
   "changelog": [
-    "Edge voice fallback: AI quota sesh hole Microsoft Bangla voice (Nabanita) porbe, tarpor Google",
-    "Voice style-e Edge voice toggle (default on, unofficial)",
-    "Edge voice cache: ekbar shunle pore offline-o cholbe"
+    "Ultra fast: voice first-audio, mic live text, online correction shob druto",
+    "Voice chain hard fix: Gemini -> Edge bn-BD unlimited -> Google, overlap hobe na",
+    "Edge prefetch + corrupt cache auto-fix, slow net-e voice katbe na",
+    "Roman/Feni text Edge-e jabe na, emoji/chat dots porbe na"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
