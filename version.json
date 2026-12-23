@@ -1,14 +1,14 @@
 {
-  "versionCode": 22,
-  "versionName": "1.2.2",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.2/AddaKeys-1.2.2.apk",
-  "sha256": "c7b3532cfa736c6c7a8cb13b0772cef2d5866b00ade1ae057a16b69c45acde72",
-  "sizeBytes": 808186,
+  "versionCode": 23,
+  "versionName": "1.2.3",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.3/AddaKeys-1.2.3.apk",
+  "sha256": "ba6a12ba68f13032acbae094c7bad2b612af5bf41e66c337bee8801cbd535cfb",
+  "sizeBytes": 812282,
   "changelog": [
-    "Smooth + stable: app fast open, crash fix, keyboard instant",
-    "Notun mic dictation ager lekha replace korbe, append hobe na",
-    "Dictionary 20316, suggestion/glide fast, voice/listen fix",
-    "Crash log About-e copy/share (personal lekha thake na)"
+    "Mic fix: app translator mic abar kaj korbe, text na ashle clear Banglish error + retry",
+    "Fallback bn-BD -> bn -> Google/default -> voice screen, stuck Shunchi ar na",
+    "Notun dictation ager lekha replace, pause-e same session-e jog, cancel safe, auto-stop",
+    "Keyboard typing/mic sanity fix: composing fail hole direct commit, stale voice callback block"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
