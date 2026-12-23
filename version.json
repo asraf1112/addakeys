@@ -1,14 +1,13 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.7",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.7/AddaKeys-1.2.7.apk",
-  "sha256": "782334302f96f7a97bb1d220de83162f318a69fa164ca4a5733ce38bd4fbb52a",
-  "sizeBytes": 832762,
+  "versionCode": 28,
+  "versionName": "1.2.8",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.8/AddaKeys-1.2.8.apk",
+  "sha256": "8587ea87c58fe46d1118330021368bf1cd46e9d8ff518fdfc0ed3b4c79ec6e21",
+  "sizeBytes": 895044,
   "changelog": [
-    "Ultra fast: voice first-audio, mic live text, online correction shob druto",
-    "Voice chain hard fix: Gemini -> Edge bn-BD unlimited -> Google, overlap hobe na",
-    "Edge prefetch + corrupt cache auto-fix, slow net-e voice katbe na",
-    "Roman/Feni text Edge-e jabe na, emoji/chat dots porbe na"
+    "Notun logo: A theke A — deep teal ribbon A, vitore Bangla aa",
+    "Launcher, round, themed icon ar splash-e notun logo",
+    "App header-eo notun logo, shob jaygay ek brand"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
