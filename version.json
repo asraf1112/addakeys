@@ -1,13 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.8",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.8/AddaKeys-1.2.8.apk",
-  "sha256": "8587ea87c58fe46d1118330021368bf1cd46e9d8ff518fdfc0ed3b4c79ec6e21",
-  "sizeBytes": 895044,
+  "versionCode": 29,
+  "versionName": "1.2.9",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.2.9/AddaKeys-1.2.9.apk",
+  "sha256": "f45f28a96e0c1c47362577a7fda8032187ec29aa1bfb04f52f7f4e904e5d1fff",
+  "sizeBytes": 899140,
   "changelog": [
-    "Notun logo: A theke A — deep teal ribbon A, vitore Bangla aa",
-    "Launcher, round, themed icon ar splash-e notun logo",
-    "App header-eo notun logo, shob jaygay ek brand"
+    "Voice shona na gele auto Edge/Google fallback — silent audio success hobe na",
+    "Shob voice media volume-e, volume 0 thakle barano hobe",
+    "Corrupt/silent cache delete, ultra fast retry"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
