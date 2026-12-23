@@ -1,13 +1,13 @@
 {
-  "versionCode": 31,
-  "versionName": "1.3.1",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.1/AddaKeys-1.3.1.apk",
-  "sha256": "908bc1adb6216e2803d3605339b19b434023c438c89a30bbca52418ec7561117",
+  "versionCode": 32,
+  "versionName": "1.3.2",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.2/AddaKeys-1.3.2.apk",
+  "sha256": "dc2469e910123d30de7e922fb90c2d30e9377b10a62f7e5abd6535ee437f2d0d",
   "sizeBytes": 903236,
   "changelog": [
-    "Edge voice notun Microsoft endpoint, exact error stage log",
-    "AI voice cache playback fix, fallback ultra fast",
-    "Edge fail hole circuit breaker, Google druto bajbe"
+    "AI keys: 5+ Gemini key (max 10), proti line-e ekta ba comma diye",
+    "Ekta key-r limit sesh (429) hole porer key auto try, alada project = alada limit",
+    "AI voice + auto correction duitatei multi-key rotation, per-key cooldown"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
