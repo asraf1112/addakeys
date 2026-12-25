@@ -1,20 +1,19 @@
 {
-  "versionCode": 36,
-  "versionName": "1.3.6",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.6/AddaKeys-1.3.6.apk",
-  "sha256": "16c288fb9632ca61ac05681ef8582c495bf0d9121b8d14b56789a35286aff262",
-  "sizeBytes": 956554,
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.7/AddaKeys-1.3.7.apk",
   "changelog": [
-    "Strong suggestion: 920 daily kotha (kmn aso, ki khobor, alhamdulillah, khabar khaiso...) ektu likhlei full phrase suggestion-e, context bujhe porer kothao suggest kore, kemon/valo full spelling-eo kmn aso/vlo asbe",
-    "Gmail completion: Options > My emails-e Gmail add koro, pore koyek letter likhlei full address asbe; bar bar lekha kotha keyboard shikhe nibe, ektu likhlei full sentence suggestion",
-    "Clean keyboard: upore sudhu suggestion + mic + ekta menu, sob feature menu-r vitore",
-    "Smart Reply: onner message copy kore keyboard khulle reply suggestion; chaile Options theke Smart Reply (notification) on kore auto reply suggestion-o paba — sob phone-ei thakbe, cloud-e jabe na",
-    "Feni/Noakhali mode puropuri remove kora hoise"
+    "Reply suggestion: onner boro message copy kore keyboard menu theke Reply suggestion chap dile emotional/casual/serious/short/long reply asbe \u2014 ekhn aro human, message er asol point dhore reply (sorry/miss/important bujhe)",
+    "Clean impressive keyboard UI: suggestion/mic/menu aro porishkar, options panel group kora, reply panel card style",
+    "Privacy: Reply suggestion prothom bar Gemini te message pathanor age permission chaibe, chaile offline reply-o hbe; OTP/bank type message refuse korbe",
+    "Ager sob feature ache: 920 daily phrase suggestion, Gmail completion, bar bar lekha kotha shikha, Smart Reply, incognito, Fix my Banglish"
   ],
-  "minSupportedVersionCode": 1,
-  "forceUpdate": false,
+  "configUrl": "",
+  "configVersion": 0,
   "dictionaryUrl": "",
   "dictionaryVersion": 0,
-  "configUrl": "",
-  "configVersion": 0
+  "forceUpdate": false,
+  "minSupportedVersionCode": 1,
+  "sha256": "83afcb1c300c05136f73efa5bd2dd6a594324fedec88642e51701c659b0f1d03",
+  "sizeBytes": 981130,
+  "versionCode": 37,
+  "versionName": "1.3.7"
 }
