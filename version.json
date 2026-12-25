@@ -1,13 +1,15 @@
 {
-  "versionCode": 35,
-  "versionName": "1.3.5",
-  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.5/AddaKeys-1.3.5.apk",
-  "sha256": "bf16f3058ab28d305aa9ee2af95130cb043e1246ca4055c8093270039ab3a19c",
-  "sizeBytes": 919620,
+  "versionCode": 36,
+  "versionName": "1.3.6",
+  "apkUrl": "https://github.com/asraf1112/addakeys/releases/download/v1.3.6/AddaKeys-1.3.6.apk",
+  "sha256": "16c288fb9632ca61ac05681ef8582c495bf0d9121b8d14b56789a35286aff262",
+  "sizeBytes": 956554,
   "changelog": [
-    "Next-word prediction: kmn likhe space dile aso? suggest korbe (style/Feni bujhe), ↩ revert chip-e autocorrect undo, suggestion long-press = forget",
-    "🕶 Incognito + sensitive field protection, clipboard OTP masked ar 1 ghonta pore expire; voice cleanup: mane/umm bad, dari/comma/proshno command, undo",
-    "✨ Fix my Banglish: spacing/repeat/shortcut ek tap-e fix, undo shoho"
+    "Strong suggestion: 920 daily kotha (kmn aso, ki khobor, alhamdulillah, khabar khaiso...) ektu likhlei full phrase suggestion-e, context bujhe porer kothao suggest kore, kemon/valo full spelling-eo kmn aso/vlo asbe",
+    "Gmail completion: Options > My emails-e Gmail add koro, pore koyek letter likhlei full address asbe; bar bar lekha kotha keyboard shikhe nibe, ektu likhlei full sentence suggestion",
+    "Clean keyboard: upore sudhu suggestion + mic + ekta menu, sob feature menu-r vitore",
+    "Smart Reply: onner message copy kore keyboard khulle reply suggestion; chaile Options theke Smart Reply (notification) on kore auto reply suggestion-o paba — sob phone-ei thakbe, cloud-e jabe na",
+    "Feni/Noakhali mode puropuri remove kora hoise"
   ],
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
